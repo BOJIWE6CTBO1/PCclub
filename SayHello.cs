@@ -1,4 +1,7 @@
 static void SayHello(string name)
 {
-    Console.WriteLine($"Привет, {name}!");   // интерполяция строк
+    if (string.IsNullOrWhiteSpace(name))
+        name = "гость";                       // значение по умолчанию
+
+    Console.WriteLine($"Привет, {name}!");
 }
