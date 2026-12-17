@@ -1,5 +1,4 @@
 static void SayHello(string name)
 {
-    string text = "Привет, " + name + "!";
-    Console.WriteLine(text);
+    Console.WriteLine($"Привет, {name}!");   // интерполяция строк
 }
