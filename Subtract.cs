@@ -1,7 +1,13 @@
-// Сигнатура: static int Subtract(int a, int b)
-//   возвращает разность двух целых чисел
-static int Subtract(int a, int b)
+using System;
+
+namespace PCclub
 {
-	// Тело: вычисляем a - b с проверкой переполнения
-	checked { return a - b; }
+	// Класс-функция вычитания
+	public class Subtract
+	{
+		public int Calculate(int a, int b)
+		{
+			checked { return a - b; }
+		}
+	}
 }
