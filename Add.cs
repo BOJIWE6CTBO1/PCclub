@@ -1,4 +1,4 @@
 static int Add(int a, int b)
 {
-	return a + b;   // убрали лишнюю переменную
+	checked { return a + b; }   // кинет исключение при переполнении
 }
