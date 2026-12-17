@@ -1,4 +1,4 @@
 static int Subtract(int a, int b)
 {
-	return a - b;
+	checked { return a - b; }
 }
